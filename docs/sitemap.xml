@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Homepage -->
+  <url>
+    <loc>https://typefree.app/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/index.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/index.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/index.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/index.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/index.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/index.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/index.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/index.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/index.en.html"/>
+  </url>
+
+  <!-- Pricing -->
+  <url>
+    <loc>https://typefree.app/pricing.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/pricing.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/pricing.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/pricing.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/pricing.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/pricing.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/pricing.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/pricing.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/pricing.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/pricing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/pricing.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/pricing.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/pricing.en.html"/>
+  </url>
+
+  <!-- Setup Guide -->
+  <url>
+    <loc>https://typefree.app/setup-guide.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/setup-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/setup-guide.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/setup-guide.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/setup-guide.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/setup-guide.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/setup-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/setup-guide.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/setup-guide.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/setup-guide.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/setup-guide.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/setup-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/setup-guide.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/setup-guide.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/setup-guide.en.html"/>
+  </url>
+
+  <!-- Privacy -->
+  <url>
+    <loc>https://typefree.app/privacy.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/privacy.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/privacy.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/privacy.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/privacy.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/privacy.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/privacy.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/privacy.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/privacy.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/privacy.en.html"/>
+  </url>
+
+  <!-- Terms -->
+  <url>
+    <loc>https://typefree.app/terms.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/terms.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/terms.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/terms.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/terms.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/terms.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/terms.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/terms.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/terms.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/terms.en.html"/>
+  </url>
+
+  <!-- Refund -->
+  <url>
+    <loc>https://typefree.app/refund.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/refund.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/refund.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/refund.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/refund.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/refund.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/refund.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/refund.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/refund.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/refund.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/refund.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/refund.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/refund.en.html"/>
+  </url>
+
+  <!-- Recover -->
+  <url>
+    <loc>https://typefree.app/recover.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/recover.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/recover.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/recover.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/recover.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/recover.zh-Hant.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/recover.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/recover.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/recover.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/recover.en.html"/>
+  </url>
+  <url>
+    <loc>https://typefree.app/recover.en.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/recover.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/recover.zh-Hant.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://typefree.app/recover.en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://typefree.app/recover.en.html"/>
+  </url>
+</urlset>

@@ -252,7 +252,7 @@
   ctabs.forEach((t) => t.addEventListener('click', () => showCase(+t.dataset.case)));
   $('.raw-text', board).innerHTML = $('.r', data[0]).innerHTML;
   $('.clean-text', board).textContent = $('.c', data[0]).textContent;
-  $('.btags', board).innerHTML = '<span>口误修正</span>';
+  $('.btags', board).innerHTML = data[0].dataset.tags.split(',').map((s) => `<span>${s}</span>`).join('');
   let caseSeen = false;
   new IntersectionObserver((es) => {
     if (!caseSeen && es.some((e) => e.isIntersecting)) { caseSeen = true; showCase(0); }

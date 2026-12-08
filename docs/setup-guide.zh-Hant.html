@@ -3,8 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Typefree · 5 分鐘拿到 API Key（手把手圖文教程）</title>
-<meta name="description" content="完全沒接觸過也不怕。跟著圖一步步點，幾分鐘拿到 API Key，讓 Typefree 跑起來。">
+<title>火山引擎與通義千問 API Key 設定教程（5 分鐘圖文指南）· Typefree</title>
+<meta name="description" content="手把手圖文教程：5 分鐘免費申請火山引擎（豆包）語音辨識和阿里雲百煉（通義千問）API Key，填入 Typefree 即可永久免費、不限字數使用開源 Mac AI 語音輸入法。">
+<link rel="canonical" href="https://typefree.app/setup-guide.zh-Hant.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/setup-guide.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/setup-guide.zh-Hant.html">
+<link rel="alternate" hreflang="en" href="https://typefree.app/setup-guide.en.html">
+<link rel="alternate" hreflang="x-default" href="https://typefree.app/setup-guide.en.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Typefree">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://typefree.app/setup-guide.zh-Hant.html">
+<meta property="og:title" content="火山引擎與通義千問 API Key 設定教程（5 分鐘圖文指南）· Typefree">
+<meta property="og:description" content="手把手圖文教程：5 分鐘免費申請火山引擎語音辨識和阿里雲百煉 API Key，填入 Typefree 永久免費使用 Mac AI 語音輸入。">
+<meta property="og:image" content="https://typefree.app/og-zh-Hant.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="火山引擎與通義千問 API Key 設定教程 · Typefree">
+<meta name="twitter:description" content="5 分鐘免費拿到火山引擎與阿里雲百煉 API Key，永久免費使用 Typefree Mac AI 語音輸入法。">
+<meta name="twitter:image" content="https://typefree.app/og-zh-Hant.png">
 <style>
   /* ===== 設計令牌：與官網 index-new / macOS App 一套（系統原生灰）===== */
   :root{
@@ -140,8 +158,36 @@
   .langsw a:first-child{border-left:0;}
   .langsw a.on{color:var(--ink);background:var(--alt2);}
 </style>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%23ffffff'/%3E%3Cg fill='%231D1D1F'%3E%3Crect x='5.25' y='9.77' width='1.73' height='4.43' rx='0.87'/%3E%3Crect x='8.18' y='7.85' width='1.73' height='8.27' rx='0.87'/%3E%3Crect x='11.13' y='6.47' width='1.73' height='11.04' rx='0.87'/%3E%3Crect x='14.06' y='8.39' width='1.73' height='7.2' rx='0.87'/%3E%3Crect x='16.99' y='10.05' width='1.73' height='3.87' rx='0.87'/%3E%3C/g%3E%3C/svg%3E">
-<script>(function(){var P="zh-Hant";try{var s=localStorage.getItem("tf_lang");var w=s;if(!w){var n=(navigator.language||"").toLowerCase();w=n.indexOf("en")===0?"en":/hant|tw|hk|mo/.test(n)?"zh-Hant":"zh-Hans";}if(w!==P){var m={"zh-Hans":"setup-guide.html","zh-Hant":"setup-guide.zh-Hant.html","en":"setup-guide.en.html"};var t=m[w];var cur=location.pathname.split("/").pop();if(t&&t!==cur){location.replace(t);}}}catch(e){}})();</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "5 分鐘拿到火山引擎與通義千問 API Key，設定 Typefree Mac AI 語音輸入",
+  "description": "手把手圖文教程：申請阿里雲百煉（通義千問）和火山引擎（豆包語音）API Key，並填入 Typefree 實現永久免費、不限字數語音輸入。",
+  "totalTime": "PT5M",
+  "inLanguage": "zh-Hant",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "name": "申請阿里雲百煉（通義千問）API Key",
+      "text": "開啟阿里雲百煉控制台，完成實名認證後進入 API Key 頁面，選擇預設業務空間建立並複製 sk- 開頭的 API Key。"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "開通火山引擎語音辨識並取得 API Key",
+      "text": "開啟火山語音控制台，完成個人實名認證，在系統管理 → 開通管理中開通「錄音檔案識別 1.0」與「錄音檔案識別 2.0」，再於 API Key 管理頁複製完整金鑰。"
+    },
+    {
+      "@type": "HowToStep",
+      "name": "把兩把 API Key 填進 Typefree",
+      "text": "開啟 Typefree 設定 → 模型，將火山引擎 API Key 填入語音辨識並測試連線，將阿里雲百煉 API Key 填入語音最佳化並測試連線。"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -206,7 +252,7 @@
     <li><b>新賬號第一次會讓你先做「實名認證」。</b>點建立時如果彈出「您未完善個人基本資訊」，點彈框裡的<b>「去完善」</b>，按提示填你的<b>真實姓名 + 身份證號</b>（這是阿里的規定，大約 2 分鐘）。填完回到這個頁面、重新整理一下就能建立了。
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_ali_realname.png" alt="阿里新使用者實名認證提示">
+          <img loading="lazy" decoding="async" src="guide-assets/g_ali_realname.png" alt="阿里新使用者實名認證提示">
           <div class="mask" style="top:0;right:0;width:13%;height:7%;"></div>
           <div class="pin" style="top:19%;left:71.5%;width:8.5%;height:6%;"><span class="lbl">點去完善</span></div>
         </div>
@@ -216,7 +262,7 @@
     <li><b>點頁面正中紫色的「建立 API Key」按鈕。</b>
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_ali_apikey.png" alt="阿里百鍊 API Key 頁">
+          <img loading="lazy" decoding="async" src="guide-assets/g_ali_apikey.png" alt="阿里百鍊 API Key 頁">
           <div class="mask" style="top:0;right:0;width:13%;height:7%;"></div>
           <div class="pin" style="top:60%;left:45.5%;width:13.5%;height:6.5%;"><span class="lbl">點這裡建立</span></div>
         </div>
@@ -226,7 +272,7 @@
     <li><b>彈出的框裡：業務空間選「預設業務空間」</b>（一定要選，不選點確定會飄紅），<b>描述可以不填，許可權保持「全部」，點「確定」。</b>
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_ali_create.png" alt="阿里建立 API Key 對話方塊">
+          <img loading="lazy" decoding="async" src="guide-assets/g_ali_create.png" alt="阿里建立 API Key 對話方塊">
           <div class="mask" style="top:0;right:0;width:13%;height:7%;"></div>
           <div class="pin" style="top:26.5%;left:26.5%;width:47%;height:6.5%;"><span class="lbl">選「預設業務空間」</span></div>
           <div class="pin" style="top:81.5%;left:65.5%;width:10.5%;height:6.5%;"><span class="lbl">點確定</span></div>
@@ -237,7 +283,7 @@
     <li><b>建立成功會彈出完整鑰匙（<code>sk-</code> 開頭），馬上點「複製」存好！</b>
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_ali_success.png" alt="阿里 API Key 建立成功，點複製儲存">
+          <img loading="lazy" decoding="async" src="guide-assets/g_ali_success.png" alt="阿里 API Key 建立成功，點複製儲存">
           <div class="mask" style="top:0;right:0;width:13%;height:7%;"></div>
           <div class="pin" style="top:27%;left:63.5%;width:9.5%;height:6.5%;"><span class="lbl">點複製</span></div>
           <div class="pin" style="top:68.5%;left:59.5%;width:9.5%;height:6%;"><span class="lbl">或點下載存成檔案</span></div>
@@ -264,7 +310,7 @@
     <li><b>新賬號先做個「實名認證」</b>（火山要求實名後才能開通服務）。在「賬號管理 → 實名認證」裡選<b>個人認證</b>，用<b>微信 / 抖音 APP 掃臉</b>最快，手機掃一下臉，1 分鐘搞定。
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_volc_realname.png" alt="火山引擎個人實名認證">
+          <img loading="lazy" decoding="async" src="guide-assets/g_volc_realname.png" alt="火山引擎個人實名認證">
         </div>
         <figcaption>實名認證選「個人認證 → 微信/抖音 APP 掃臉認證」（圖中紅框），手機掃臉最快。已實名的老賬號跳過這步。</figcaption>
       </figure>
@@ -272,7 +318,7 @@
     <li><b>⚠️ 關鍵一步：開通「錄音檔案識別 1.0」和「2.0」兩個服務。</b>火山和阿里不一樣——<b>識別服務要單獨開通</b>（都免費送額度）。在左側「<b>系統管理 → 開通管理</b>」的「大模型」標籤頁裡，找到這兩個、各點一次「開通」：<br>　·「<b>錄音檔案識別 1.0</b>」＝ App 的<b>極速版 + 標準版</b>（這兩檔都在它裡面）<br>　·「<b>錄音檔案識別 2.0</b>」＝ App 的 <b>2.0</b><br>開通這兩個，App 三檔就都能用了。
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_volc_activate.png" alt="火山開通管理頁">
+          <img loading="lazy" decoding="async" src="guide-assets/g_volc_activate.png" alt="火山開通管理頁">
           <div class="mask" style="top:0;right:0;width:10%;height:9%;"></div>
           <div class="pin" style="top:13%;left:8%;width:28%;height:6.5%;"><span class="lbl">① 錄音檔案識別2.0</span></div>
           <div class="pin" style="top:13%;left:89.5%;width:7.5%;height:6.5%;"><span class="lbl">開通</span></div>
@@ -287,7 +333,7 @@
       進入後，平臺已自動建好一把（名字像「預設體驗中心使用」），點鑰匙後面的「👁 眼睛」看到完整的、點複製即可；或點左上「+ 建立 API Key」建個新的。
       <figure>
         <div class="shot">
-          <img src="guide-assets/g_volc_apikey.png" alt="火山語音 API Key 管理頁">
+          <img loading="lazy" decoding="async" src="guide-assets/g_volc_apikey.png" alt="火山語音 API Key 管理頁">
           <div class="mask" style="top:0;right:0;width:10%;height:9%;"></div>
           <div class="pin" style="top:17.5%;left:14%;width:12%;height:6%;"><span class="lbl">想建新的點這</span></div>
           <div class="pin" style="top:29%;left:51.5%;width:9%;height:6%;"><span class="lbl">點👁看完整→複製</span></div>

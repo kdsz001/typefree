@@ -3,19 +3,165 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Typefree — 更懂中文的開源 AI 語音輸入</title>
-<meta name="description" content="Typefree 是更懂中文的開源 AI 語音輸入，不用註冊登入。按住快捷鍵或滑鼠說話，鬆手時口水詞已經刪掉、句子已經理順，整理好的文字直接落在游標處。新使用者 7 天免費試用；自帶 API Key 永久免費；不想配置就開會員。">
-<script>/* 語言自動跳轉 + 兼容舊連結：App 裡寫死了 typefree.app/#pricing，舊首頁錨點 #how / #security 也有外鏈 */
-(function(){var P="zh-Hant",I=0,pages={"zh-Hans":["index.html","pricing.html"],"zh-Hant":["index.zh-Hant.html","pricing.zh-Hant.html"],"en":["index.en.html","pricing.en.html"]};
-try{var w=null;try{w=localStorage.getItem("tf_lang");}catch(e){}
+<title>Typefree — 開源 Mac AI 語音輸入法，更懂中文，隨口一說就是成稿</title>
+<meta name="description" content="Typefree 是專為 macOS 打造的開源 AI 語音輸入法，不用註冊登入。按住快捷鍵或滑鼠說話，自動去口水詞、理順句子、加標點分段，整理好的文字直接落到游標處。新使用者 7 天免費試用；自帶 API Key 永久免費；不想設定就開會員。">
+<link rel="canonical" href="https://typefree.app/index.zh-Hant.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://typefree.app/">
+<link rel="alternate" hreflang="zh-Hant" href="https://typefree.app/index.zh-Hant.html">
+<link rel="alternate" hreflang="en" href="https://typefree.app/index.en.html">
+<link rel="alternate" hreflang="x-default" href="https://typefree.app/index.en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Typefree">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://typefree.app/index.zh-Hant.html">
+<meta property="og:title" content="Typefree — 開源 Mac AI 語音輸入法，隨口一說就是成稿">
+<meta property="og:description" content="更懂中文的開源 macOS AI 語音輸入法，不用註冊登入。按住說話，自動去口水詞、理順句子並輸入游標處。7 天免費試用，自帶 API Key 永久免費。">
+<meta property="og:image" content="https://typefree.app/og-zh-Hant.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Typefree — 開源 Mac AI 語音輸入法，隨口一說就是成稿">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Typefree — 開源 Mac AI 語音輸入法，隨口一說就是成稿">
+<meta name="twitter:description" content="更懂中文的開源 macOS AI 語音輸入法，不用註冊登入。按住說話，自動去口水詞、理順句子。7 天免費試用，自帶 API Key 永久免費。">
+<meta name="twitter:image" content="https://typefree.app/og-zh-Hant.png">
+<script>/* 兼容舊連結：App 寫死了 typefree.app/#pricing，舊首頁錨點 #how / #security 也有外鏈 */
+(function(){var pages={"zh-Hans":"pricing.html","zh-Hant":"pricing.zh-Hant.html","en":"pricing.en.html"};
+try{var h=location.hash,alias={"#how":"#demo","#security":"#open"};if(alias[h])h=alias[h];
+if(h==="#pricing"){var w=null;try{w=localStorage.getItem("tf_lang");}catch(e){}
 if(!pages[w]){var n=(navigator.language||"").toLowerCase();w=n.indexOf("en")===0?"en":/hant|tw|hk|mo/.test(n)?"zh-Hant":"zh-Hans";}
-var h=location.hash,alias={"#how":"#demo","#security":"#open"};if(alias[h])h=alias[h];
-if(I===0&&h==="#pricing"){location.replace(pages[w][1]);return;}
-if(w!==P){location.replace(pages[w][I]+h);return;}
+location.replace(pages[w]);return;}
 if(h!==location.hash)history.replaceState(null,"",h);}catch(e){}})();</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23111113'/%3E%3Cg fill='%23fff'%3E%3Crect x='5.25' y='9.77' width='1.73' height='4.43' rx='0.87'/%3E%3Crect x='8.18' y='7.85' width='1.73' height='8.27' rx='0.87'/%3E%3Crect x='11.13' y='6.47' width='1.73' height='11.04' rx='0.87'/%3E%3Crect x='14.06' y='8.39' width='1.73' height='7.2' rx='0.87'/%3E%3Crect x='16.99' y='10.05' width='1.73' height='3.87' rx='0.87'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="stylesheet" href="site.css?v=20260917-6">
-<link rel="stylesheet" href="home.css?v=20260917-6">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css?v=20261208-1">
+<link rel="stylesheet" href="home.css?v=20261208-1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Typefree",
+      "url": "https://typefree.app/index.zh-Hant.html",
+      "inLanguage": "zh-Hant"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Typefree",
+      "alternateName": "Typefree AI 語音輸入法",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "macOS 14.0+",
+      "url": "https://typefree.app/index.zh-Hant.html",
+      "downloadUrl": "https://github.com/kdsz001/typefree/releases/latest/download/Typefree.dmg",
+      "image": "https://typefree.app/og-zh-Hant.png",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "inLanguage": "zh-Hant",
+      "description": "Typefree 是專為 macOS 打造的開源 AI 語音輸入法，不用註冊登入。按住快捷鍵或滑鼠說話，鬆手時自動去口水詞、理順句子、加標點分段，整理好的文字直接落到游標處。",
+      "featureList": [
+        "AI 語音辨識與自動去口水詞、理順句子、分段加標點",
+        "支援快捷鍵與滑鼠長按說話，支援手勢鎖定與取消",
+        "任意介面空白處長按隨時問 AI",
+        "句尾口令即時語音翻譯（英文、日文、韓文等）",
+        "個人詞庫與糾錯學習，越用越準",
+        "本地加密保存歷史記錄，API Key 僅存本機鑰匙圈"
+      ],
+      "sameAs": [
+        "https://github.com/kdsz001/typefree"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "自帶 API Key（永久免費）",
+          "price": "0",
+          "priceCurrency": "CNY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://typefree.app/pricing.zh-Hant.html"
+        },
+        {
+          "@type": "Offer",
+          "name": "免設定年付會員",
+          "price": "188",
+          "priceCurrency": "CNY",
+          "availability": "https://schema.org/InStock",
+          "url": "https://typefree.app/pricing.zh-Hant.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "和系統自帶的聽寫有什麼區別？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "系統聽寫更像逐字轉錄，「嗯、那個」也會照打。Typefree 會在辨識後整理語言——去口水詞、理順句子、規範數字和標點，讓輸出可以直接發送，或者直接當作給 AI 的指令。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Typefree 是開源的嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是。Mac 版程式碼以 GPL-3.0 授權公開在 GitHub，每一步資料去了哪裡都能自己核對，也可以自己編譯使用（自己編譯的版本需要填自己的 API Key）。「Typefree」名稱和圖示不在開源授權範圍內。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎麼收費？可以先免費試用嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。新使用者有 7 天免費試用，免設定、費用由我們承擔（7 天共 10,000 字）。之後兩種選擇：填入你自己的 API Key，永久免費、不限字數；或開通會員（¥188/年），不用設定任何 Key。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支援哪些服務商和模型？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "辨識用火山引擎；潤色用通義千問，模型按品質或速度自動選，也可以選「不優化」，直接輸出辨識原文。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它是完全離線的嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。辨識和整理需要呼叫雲端的語音辨識和大模型服務。Typefree 強調的是本地優先、程式碼開源、資料去向透明，而不是「斷網也能用」。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要註冊帳號嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。Typefree 沒有帳號系統：下載開啟就能說，試用不用填任何資訊。開通會員時，付款頁填一個信箱用來接收授權碼，把授權碼填進 App 就行。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不太會設定 API 的人能用嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。開通會員就不用設定任何 Key，裝好就能說話；想自己設定，也有 5 分鐘圖文教程。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的錄音和資料安全嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "歷史記錄加密保存在你自己的 Mac 上（~/.config/voicepolish/），API Key 存在系統鑰匙圈裡。用自己的 Key 時，請求只發往你設定的服務商，不經過我們；免費試用和會員期間，經我們的伺服器轉發，只轉發、不保存錄音和文字。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -52,8 +198,9 @@ if(h!==location.hash)history.replaceState(null,"",h);}catch(e){}})();</script>
   <!-- ============ 首屏 ============ -->
   <section class="hero">
     <div class="wrap">
-      <span class="kicker">開源 · 更懂中文的 AI 語音輸入</span>
+      <span class="kicker">開源 · 更懂中文的 Mac AI 語音輸入法</span>
       <h1 class="thesis" id="thesis" aria-label="隨口一說，就是成稿。">
+        <span class="sr">隨口一說，就是成稿。</span>
         <span class="ln" aria-hidden="true"><span class="fl" style="--r:-4deg;--y:-.3em">嗯…那個</span>隨口<span class="fl" style="--r:3deg;--y:.35em">呃，就是</span>一說，<span class="fl" style="--r:-3deg;--y:-.2em">然後</span></span>
         <span class="ln" aria-hidden="true"><span class="fl" style="--r:3.5deg;--y:.3em">其實吧</span>就是<span class="fl" style="--r:-3.5deg;--y:-.35em">怎麼說呢</span>成稿。<span class="fl" style="--r:4deg;--y:.25em">你懂吧？</span><span class="caret"></span></span>
       </h1>
@@ -147,12 +294,12 @@ if(h!==location.hash)history.replaceState(null,"",h);}catch(e){}})();</script>
         <div class="board" id="board">
           <div class="bcol raw">
             <div class="blabel">隨口說</div>
-            <p class="raw-text"></p>
+            <p class="raw-text">我週五下午可以過去，<del>不對，週五不行，</del>是週四下午，三點以後都可以，你幫我約一下。</p>
           </div>
           <div class="bmid"><span class="arr"><svg><use href="#i-arrow"/></svg></span></div>
           <div class="bcol clean">
-            <div class="blabel">整理後 <span class="btags"></span></div>
-            <p class="clean-text"></p>
+            <div class="blabel">整理後 <span class="btags"><span>口誤修正</span></span></div>
+            <p class="clean-text">我週四下午三點以後都可以，你幫我約一下。</p>
           </div>
         </div>
         <p class="cases-note">畫線部分是被刪掉的口水詞和說錯又改口的內容。</p>
@@ -240,7 +387,7 @@ if(h!==location.hash)history.replaceState(null,"",h);}catch(e){}})();</script>
           </div>
         </div>
 
-        <!-- 4 越用越准 -->
+        <!-- 4 越用越準 -->
         <div class="feat flip">
           <div class="feat-copy">
             <p class="say"><b>越用，越認得你的詞。</b>辨識錯的人名、產品名，你改過一次，下次自動認對；常用的詞也可以自己加進詞庫。</p>
@@ -397,7 +544,7 @@ window.TF_HOME = {
   ]
 };
 </script>
-<script src="site.js?v=20260917-6"></script>
-<script src="home.js?v=20260917-6"></script>
+<script src="site.js?v=20261208-1"></script>
+<script src="home.js?v=20261208-1"></script>
 </body>
 </html>
